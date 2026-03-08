@@ -1,3 +1,4 @@
+This is my preferred way to move mailboxes to Exchange Online, rather than dealing with migration batches in the GUI. The downside of this method is that, once the move is complete, it automatically completes, so you don't have control over when the cutover happens. I still find this preferable to deal with the migration batches, and it might be possible to get that same cutover control with New-MoveRequest.  
 
 ```powershell
 # Connect to Exchange Online
